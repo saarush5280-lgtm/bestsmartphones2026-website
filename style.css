@@ -1,0 +1,110 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+}
+
+header p {
+    opacity: 0.85;
+}
+
+/* Navigation */
+nav {
+    background: rgba(0, 0, 0, 0.35);
+    text-align: center;
+    padding: 12px;
+    backdrop-filter: blur(8px);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* Glassmorphism Container */
+.glass-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* Phone Image */
+.phone-image {
+    width: 260px;
+    display: block;
+    margin: 20px auto;
+    transition: transform 0.3s ease;
+}
+
+.phone-image:hover {
+    transform: scale(1.05);
+}
+
+/* Text */
+h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    line-height: 1.9;
+}
+
+ul li {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background: rgba(0,0,0,0.4);
+    font-size: 0.9rem;
+}
+/* Phone Pages Background Image */
+.phone-bg {
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url("bggggggg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #ffffff;
+}
